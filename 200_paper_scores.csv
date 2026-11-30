@@ -1,0 +1,201 @@
+anonymized_paper_id,primary_area,GPT-6.1 Sol,GPT-5.6 Sol,Opus 5.5,Opus 5,human_mean
+P0990be,"foundation or frontier models, including LLMs",2,2,2,2,2.33
+P0474fd,"applications to robotics, autonomy, planning",2,3,2,2,2
+Pc25f7f,reinforcement learning,2,2,2,2,2
+P9a6228,"applications to computer vision, audio, language, and other modalities",2,2,2,2,1.75
+P57280c,"foundation or frontier models, including LLMs",3,4,3,3,2.33
+Pc1ffd0,"alignment, fairness, safety, privacy, and societal considerations",2,2,2,2,1.67
+P50736f,"foundation or frontier models, including LLMs",3,4,3,3,2.67
+Pf6d86f,"unsupervised, self-supervised, semi-supervised, and supervised representation learning",2,2,2,2,2.67
+P31be93,reinforcement learning,3,3,2,2,2.67
+P66f16d,"foundation or frontier models, including LLMs",2,2,2,2,1.67
+Pb088f9,learning on time series and dynamical systems,2,2,2,2,1.67
+Pc48d4f,"applications to computer vision, audio, language, and other modalities",3,4,3,3,2.67
+P30ce1b,learning on time series and dynamical systems,2,3,2,2,1.67
+P80f50c,interpretability and explainable AI,2,4,2,3,2
+Pa5e2e2,"unsupervised, self-supervised, semi-supervised, and supervised representation learning",2,2,1,2,1.33
+P0bd759,applications to neuroscience & cognitive science,2,2,2,2,2
+P6949fd,datasets and benchmarks,2,4,2,3,2.67
+P802847,"foundation or frontier models, including LLMs",3,3,2,2,1.67
+Pb3a061,"foundation or frontier models, including LLMs",2,3,2,2,2.33
+P9be06b,"applications to robotics, autonomy, planning",2,2,2,2,1.67
+P253704,"foundation or frontier models, including LLMs",2,3,2,3,2
+P526aba,"probabilistic methods (Bayesian methods, variational inference, sampling, UQ, etc.)",3,3,2,3,2
+P3972cb,generative models,2,2,2,2,2.33
+P07d9da,learning on graphs and other geometries & topologies,2,2,1,1,2.67
+P663bbf,applications to neuroscience & cognitive science,2,2,2,2,2
+Pdce34e,"applications to physical sciences (physics, chemistry, biology, etc.)",2,4,2,3,1.33
+Pcceb52,"foundation or frontier models, including LLMs",2,3,2,3,2.67
+Pf4cc1c,"foundation or frontier models, including LLMs",2,3,2,1,2.67
+P19a3da,"applications to robotics, autonomy, planning",2,2,2,2,2.33
+P856e2a,applications to neuroscience & cognitive science,2,2,2,2,2.67
+Pa622a6,"foundation or frontier models, including LLMs",3,4,2,2,2
+P361ca1,"foundation or frontier models, including LLMs",2,2,2,3,2.33
+Pea6818,"applications to computer vision, audio, language, and other modalities",2,3,2,2,2
+P69c50c,"applications to computer vision, audio, language, and other modalities",2,2,2,2,3
+P61e529,learning theory,2,3,2,2,2
+P0f9adb,"applications to computer vision, audio, language, and other modalities",2,2,1,2,2.33
+Pe12fb8,optimization,3,3,3,3,3
+P5ef4a2,reinforcement learning,2,2,2,2,2
+P4e2c3a,"applications to robotics, autonomy, planning",2,2,2,2,1.67
+Pc27712,"applications to computer vision, audio, language, and other modalities",2,2,2,2,2
+P439ac7,"unsupervised, self-supervised, semi-supervised, and supervised representation learning",3,3,2,3,2.67
+P9accbb,generative models,3,3,2,3,3
+P60b77c,"applications to computer vision, audio, language, and other modalities",2,2,2,2,2.67
+Pfc80af,generative models,2,3,2,3,2.5
+P4f571f,"neurosymbolic & hybrid AI systems (physics-informed, logic & formal reasoning, etc.)",2,2,2,3,2
+P5bf301,generative models,3,3,3,3,2.33
+Pf0d598,reinforcement learning,3,3,2,2,2.33
+Pf92250,"applications to physical sciences (physics, chemistry, biology, etc.)",2,2,2,2,2.33
+Pd0e106,causal reasoning,2,2,1,1,1.67
+P5753ec,datasets and benchmarks,1,1,1,2,1.33
+P5cbb03,"applications to computer vision, audio, language, and other modalities",2,3,2,2,1.33
+Pcf25a3,optimization,3,3,2,2,2
+P3622d1,"infrastructure, software libraries, hardware, systems, etc.",1,1,1,1,2
+P72f3fd,"alignment, fairness, safety, privacy, and societal considerations",2,2,2,2,1.67
+P131a16,"applications to physical sciences (physics, chemistry, biology, etc.)",2,3,2,3,3
+P0c8966,"applications to robotics, autonomy, planning",2,3,2,2,1.33
+P8c8fde,"unsupervised, self-supervised, semi-supervised, and supervised representation learning",2,3,2,2,2.33
+Pd4f176,"foundation or frontier models, including LLMs",3,3,2,3,2
+P13dfa6,datasets and benchmarks,3,3,2,3,1.67
+P5f8de7,"transfer learning, meta learning, and lifelong learning",2,3,2,2,2
+Pef0509,"unsupervised, self-supervised, semi-supervised, and supervised representation learning",3,2,2,2,1.33
+Pbda0ec,"neurosymbolic & hybrid AI systems (physics-informed, logic & formal reasoning, etc.)",2,2,2,2,1.33
+P34b29f,learning on graphs and other geometries & topologies,2,3,2,3,2.33
+Pa1f553,"foundation or frontier models, including LLMs",2,2,1,2,1.67
+P252295,"applications to computer vision, audio, language, and other modalities",2,3,2,2,2
+Pa1e87c,"applications to computer vision, audio, language, and other modalities",2,2,2,2,2
+P6237f6,generative models,3,3,3,3,2.33
+P1a8661,"applications to robotics, autonomy, planning",2,3,1,1,1.67
+P8c07bc,"applications to computer vision, audio, language, and other modalities",3,3,3,3,2
+Pc00ce7,reinforcement learning,3,3,3,3,2
+P0db010,"foundation or frontier models, including LLMs",2,2,2,2,1.33
+P50222c,"transfer learning, meta learning, and lifelong learning",3,3,3,3,2
+P99ebf1,"unsupervised, self-supervised, semi-supervised, and supervised representation learning",2,2,2,2,2.33
+P1673f0,datasets and benchmarks,2,1,1,1,2
+P493d69,"infrastructure, software libraries, hardware, systems, etc.",2,4,2,3,
+P4f3340,"alignment, fairness, safety, privacy, and societal considerations",2,3,2,2,
+P4fe8d0,datasets and benchmarks,2,2,1,2,2.33
+Pf69782,learning on graphs and other geometries & topologies,1,1,1,1,1.33
+P5106b4,reinforcement learning,2,1,2,1,2
+P320011,optimization,3,3,3,3,2.67
+Pf72b70,datasets and benchmarks,3,3,3,3,3
+P663b5f,"foundation or frontier models, including LLMs",2,3,2,3,2.67
+P6324a7,"applications to computer vision, audio, language, and other modalities",2,2,2,3,1.67
+Peecca4,generative models,2,2,2,2,2.25
+P39bef7,datasets and benchmarks,2,3,2,3,2.67
+P6547a1,"alignment, fairness, safety, privacy, and societal considerations",3,3,2,3,1.33
+Pba1b93,datasets and benchmarks,2,2,2,3,2.67
+Pf60c65,"unsupervised, self-supervised, semi-supervised, and supervised representation learning",2,2,2,2,1.5
+Pe641f4,"alignment, fairness, safety, privacy, and societal considerations",2,2,2,2,2
+Pa9f659,"foundation or frontier models, including LLMs",2,3,2,2,2
+P2492c7,"applications to computer vision, audio, language, and other modalities",2,2,2,2,2.33
+P22e0d9,"probabilistic methods (Bayesian methods, variational inference, sampling, UQ, etc.)",2,2,2,2,1
+Pb7caef,"alignment, fairness, safety, privacy, and societal considerations",2,2,2,2,2.33
+P3eccb8,"applications to computer vision, audio, language, and other modalities",2,3,2,2,2.33
+P3fdbcf,"other topics in machine learning (i.e., none of the above)",2,2,2,3,2.67
+P5f5107,"foundation or frontier models, including LLMs",2,2,2,2,
+Pe6d994,learning theory,3,3,2,2,1.67
+P3ad9dd,reinforcement learning,3,4,3,3,2.67
+Pcd402f,interpretability and explainable AI,3,3,2,3,2.67
+Pb03411,"alignment, fairness, safety, privacy, and societal considerations",2,2,1,2,2
+P99b9c0,"applications to computer vision, audio, language, and other modalities",2,2,2,2,2
+Pf86027,learning on time series and dynamical systems,2,2,2,2,2
+P711131,datasets and benchmarks,2,3,2,3,2
+P7b5bfe,interpretability and explainable AI,3,3,2,3,2
+P36172d,"transfer learning, meta learning, and lifelong learning",3,3,2,3,3
+P6ff60e,"infrastructure, software libraries, hardware, systems, etc.",2,3,2,2,2.33
+Pb3af59,learning on time series and dynamical systems,2,2,2,3,2
+Pea3453,learning theory,3,4,2,3,1.33
+P673c8e,"applications to computer vision, audio, language, and other modalities",2,2,2,2,2.33
+Pb73b6f,"foundation or frontier models, including LLMs",3,3,2,3,2.33
+P4eaf44,"applications to physical sciences (physics, chemistry, biology, etc.)",2,3,2,2,2.33
+Pd1f485,"foundation or frontier models, including LLMs",3,3,2,3,1.75
+P434a91,"foundation or frontier models, including LLMs",2,2,1,2,
+Pfea411,generative models,2,3,2,2,2
+P1bf9e4,datasets and benchmarks,3,3,3,3,2
+P9ee804,"foundation or frontier models, including LLMs",3,3,2,2,1.67
+P35befa,interpretability and explainable AI,2,3,2,2,3
+Pb683da,datasets and benchmarks,2,2,1,2,1.67
+P23de87,"alignment, fairness, safety, privacy, and societal considerations",3,3,2,2,2
+Pca5f6d,"other topics in machine learning (i.e., none of the above)",2,3,2,2,2.67
+Pa6f4a9,"probabilistic methods (Bayesian methods, variational inference, sampling, UQ, etc.)",2,3,2,2,2.5
+P0b8a09,reinforcement learning,2,2,2,3,2.75
+P78f9f8,"applications to robotics, autonomy, planning",3,3,2,2,2
+P166521,"applications to robotics, autonomy, planning",3,3,2,3,2.25
+Pd5bdc0,"applications to physical sciences (physics, chemistry, biology, etc.)",2,2,2,2,2
+P68225e,"applications to computer vision, audio, language, and other modalities",2,3,2,2,1.67
+P7aa0d8,"transfer learning, meta learning, and lifelong learning",2,3,2,3,1.67
+P158e87,datasets and benchmarks,2,2,2,3,2.33
+P4bcb4f,"alignment, fairness, safety, privacy, and societal considerations",2,3,2,2,2
+P7b2c87,"alignment, fairness, safety, privacy, and societal considerations",2,1,2,3,1.33
+P85ecc8,"foundation or frontier models, including LLMs",2,3,2,2,2
+P9518a6,"other topics in machine learning (i.e., none of the above)",1,2,1,2,2.33
+P16a636,"applications to physical sciences (physics, chemistry, biology, etc.)",2,3,2,2,2.33
+P983530,"foundation or frontier models, including LLMs",1,1,1,1,2
+P05b76e,"foundation or frontier models, including LLMs",2,1,2,2,2.67
+P1839b3,"alignment, fairness, safety, privacy, and societal considerations",2,2,2,2,1.33
+Pec6402,"foundation or frontier models, including LLMs",2,2,2,2,2.33
+P5e5272,"probabilistic methods (Bayesian methods, variational inference, sampling, UQ, etc.)",2,3,2,3,2
+P6644bf,"applications to computer vision, audio, language, and other modalities",2,2,2,2,2.33
+P0aa976,"foundation or frontier models, including LLMs",2,3,2,2,1.67
+Pa8105d,"foundation or frontier models, including LLMs",3,3,2,3,1.67
+P67baf6,reinforcement learning,2,2,2,2,1.67
+Pd7f4c1,learning on time series and dynamical systems,2,2,2,2,2
+P659c62,"applications to computer vision, audio, language, and other modalities",3,3,3,2,2.67
+P858cd6,"alignment, fairness, safety, privacy, and societal considerations",1,1,1,1,2
+P01f350,"applications to robotics, autonomy, planning",2,1,2,2,1.67
+P4c2f44,reinforcement learning,3,3,2,2,1.67
+Pd2fee3,"applications to computer vision, audio, language, and other modalities",2,2,2,2,2
+P567ea3,interpretability and explainable AI,2,2,2,2,1.67
+Pd97aba,reinforcement learning,3,3,3,3,2
+P51435e,"alignment, fairness, safety, privacy, and societal considerations",3,4,2,2,1.33
+P2f1f0b,"foundation or frontier models, including LLMs",3,3,2,3,1.33
+P9fec69,generative models,2,3,2,2,2.33
+Pcc371c,generative models,2,3,2,2,2.33
+P7c0e8c,datasets and benchmarks,2,2,2,2,1.33
+P93d29e,interpretability and explainable AI,2,3,2,2,2
+P71bee9,"applications to computer vision, audio, language, and other modalities",2,3,2,2,2
+P6ab34e,"transfer learning, meta learning, and lifelong learning",2,2,2,2,2
+P620703,generative models,3,3,2,3,2.33
+Pbc1324,interpretability and explainable AI,3,3,2,3,3
+Pfcfddf,"unsupervised, self-supervised, semi-supervised, and supervised representation learning",3,3,2,2,2.33
+P95ecc3,learning theory,2,3,2,2,2
+P112f58,"transfer learning, meta learning, and lifelong learning",2,3,2,2,2
+Pbeaa76,learning on graphs and other geometries & topologies,3,3,2,3,2.33
+Pf2f2b0,"foundation or frontier models, including LLMs",3,3,2,2,1.75
+Pa04cd6,learning on graphs and other geometries & topologies,2,3,2,2,1.67
+Pbada29,"applications to robotics, autonomy, planning",2,1,2,2,2
+Pa0e582,"other topics in machine learning (i.e., none of the above)",2,2,2,2,2
+Pa2bf19,"applications to computer vision, audio, language, and other modalities",2,2,2,2,2
+Pa5172d,optimization,2,3,2,2,2
+Pa3a501,datasets and benchmarks,2,2,2,1,2
+P6df05a,optimization,2,2,2,2,2
+P045e0b,"foundation or frontier models, including LLMs",1,1,1,1,1.67
+P7222ea,"applications to physical sciences (physics, chemistry, biology, etc.)",2,2,2,2,1.33
+P844c14,"applications to computer vision, audio, language, and other modalities",3,3,2,3,2
+P815411,"alignment, fairness, safety, privacy, and societal considerations",2,3,2,2,3
+Pd6c3da,generative models,2,3,2,2,1.67
+Pda433c,"applications to robotics, autonomy, planning",2,2,2,2,
+P187ad9,optimization,2,3,2,2,2.33
+P3b5ea1,"alignment, fairness, safety, privacy, and societal considerations",2,2,2,2,2
+Pc2630f,interpretability and explainable AI,2,2,2,2,2.33
+P44e3ef,generative models,2,2,1,2,2
+Pd39d93,optimization,2,2,2,2,1.67
+P94e74b,"applications to computer vision, audio, language, and other modalities",2,3,2,2,1.67
+P64c878,generative models,2,2,2,2,
+Pa1201f,"applications to computer vision, audio, language, and other modalities",3,3,3,3,2.33
+Pbdf898,learning theory,2,2,2,2,3
+P100bd8,"applications to computer vision, audio, language, and other modalities",2,2,1,1,
+P8806ea,"foundation or frontier models, including LLMs",3,3,2,2,
+P0ee1e9,"alignment, fairness, safety, privacy, and societal considerations",2,3,2,2,2.33
+P848d18,optimization,2,2,2,2,1.33
+Pb53d04,"other topics in machine learning (i.e., none of the above)",2,2,2,2,2.33
+P8560fd,generative models,2,2,2,2,2
+P1b10a8,"applications to computer vision, audio, language, and other modalities",3,3,2,3,2.33
+Pb6aaf4,causal reasoning,2,3,2,3,2
+P863aef,"unsupervised, self-supervised, semi-supervised, and supervised representation learning",3,3,3,3,2
+P0e05d0,"neurosymbolic & hybrid AI systems (physics-informed, logic & formal reasoning, etc.)",2,2,2,2,2
+P9606dc,"unsupervised, self-supervised, semi-supervised, and supervised representation learning",3,3,2,3,2
+Pccc913,datasets and benchmarks,2,2,2,3,3
+P2987cd,learning theory,1,1,1,2,2.33
